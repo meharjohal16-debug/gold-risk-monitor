@@ -287,7 +287,7 @@ with tabs[4]:
         c = st.columns(3)
         c[0].metric("MAE", "$" + num(sm.get("MAE", sm.get("mae"))), help="Average $ miss over 30 days")
         c[1].metric("RMSE", "$" + num(sm.get("RMSE", sm.get("rmse"))), help="Like MAE, punishes big misses more")
-        c[2].metric("MAPE", num(sm.get("MAPE", sm.get("mape")), "{:.2f}%"), help="Average % miss")
+        c[2].metric("MAPE", num(sm.get("MAPE (%)"), "{:.2f}%"), help="Average % miss")
     if rolling is not None:
         st.write("Results for each test window (one row per forecast origin):")
         mc = find_col(rolling, "model")
