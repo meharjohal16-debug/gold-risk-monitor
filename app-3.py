@@ -26,7 +26,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 # OPTIONAL: Google Sheet "Gold Risk Log" published as CSV (File > Share > Publish to web > CSV).
 # When set, the dashboard shows the latest AI-agent analysis from the sheet automatically.
-SHEET_CSV_URL = ""
+SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQwlwVwBgK4_R6nh752QH30n09MaExF2SvZVPmdYLR0vuTK1lPnm0Ba_uIuDasfOwErQtXDvfQeaxzO/pub?gid=0&single=true&output=csv"
 
 
 def path(name):
