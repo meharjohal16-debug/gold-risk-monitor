@@ -173,15 +173,16 @@ st.caption(
 if payload.get("demo_mode"):
     st.warning("These outputs come from a DEMO run (lowered trigger limits). They are not a real alert.")
 
-k = st.columns(5)
+k = st.columns(6)
 k[0].metric("Latest price", "$" + num(payload.get("latest_price", price.iloc[-1])),
             help="Data through " + str(payload.get("data_through", price.index[-1].date())))
 k[1].metric("Day-30 forecast", "$" + num(payload.get("forecast_day30")),
             num(payload.get("forecast_change_pct_day30"), "{:+.2f}%", ""))
-k[2].metric("95% range (day 30)",
-            "$" + num(payload.get("lower_95_day30"), "{:,.0f}") + " – $" + num(payload.get("upper_95_day30"), "{:,.0f}"))
-k[3].metric("Downside to lower bound", num(payload.get("downside_to_lower_bound_pct"), "{:.1f}%"))
-k[4].metric("Triggers fired", f"{payload.get('triggers_fired_count', 'n/a')} of 3")
+k[2].metric("Lower 95% (day 30)", "$" + num(payload.get("lower_95_day30")),
+            num(payload.get("downside_to_lower_bound_pct"), "{:.2f}%", ""), help="Worst case in the 95% range")
+k[3].metric("Upper 95% (day 30)", "$" + num(payload.get("upper_95_day30")), help="Best case in the 95% range")
+k[4].metric("Range width", num(payload.get("range_width_pct"), "{:.1f}%"), help="Width of the 95% range as % of today's price")
+k[5].metric("Triggers fired", f"{payload.get('triggers_fired_count', 'n/a')} of 3")
 
 tabs = st.tabs(["1. History", "2. Trend & seasonality", "3. Model comparison",
                 "4. Forecast", "5. Accuracy", "6. Trigger monitor", "7. AI agent"])
