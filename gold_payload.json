@@ -1,17 +1,17 @@
 {
   "project": "Gold Price Risk Monitor",
-  "generated_at_utc": "2026-12-18T15:43:24+00:00",
+  "generated_at_utc": "2026-12-19T04:37:40+00:00",
   "asset": "Gold futures (GC=F), USD per troy ounce",
   "data_through": "2026-12-17",
   "latest_price": 3734.6,
   "horizon_trading_days": 30,
   "forecast_model": "ARIMA(3, 1, 3)",
-  "forecast_day30": 3741.21,
-  "lower_95_day30": 3258.56,
-  "upper_95_day30": 4223.87,
-  "forecast_change_pct_day30": 0.18,
-  "downside_to_lower_bound_pct": -12.75,
-  "range_width_pct": 25.85,
+  "forecast_day30": 3740.03,
+  "lower_95_day30": 3257.95,
+  "upper_95_day30": 4222.1,
+  "forecast_change_pct_day30": 0.15,
+  "downside_to_lower_bound_pct": -12.76,
+  "range_width_pct": 25.82,
   "indicators": {
     "ma_20": 3689.56,
     "ma_50": 3903.09,
@@ -36,14 +36,14 @@
   "model_metrics_rolling_30d": [
     {
       "Model": "ARIMA",
-      "MAE": 235.423,
-      "RMSE": 279.223,
-      "MAPE (%)": 5.301
+      "MAE": 234.491,
+      "RMSE": 278.211,
+      "MAPE (%)": 5.282
     },
     {
       "Model": "Holt Damped ETS",
-      "MAE": 240.579,
-      "RMSE": 287.687,
+      "MAE": 240.58,
+      "RMSE": 287.688,
       "MAPE (%)": 5.427
     },
     {
@@ -61,193 +61,193 @@
   ],
   "selected_model_metrics": {
     "Model": "ARIMA",
-    "MAE": 235.423,
-    "RMSE": 279.223,
-    "MAPE (%)": 5.301
+    "MAE": 234.491,
+    "RMSE": 278.211,
+    "MAPE (%)": 5.282
   },
   "best_model_by_mape": "ARIMA",
   "forecast_path": [
     {
       "date": "2026-12-18",
-      "forecast": 3744.39,
-      "lower_95": 3655.59,
-      "upper_95": 3833.2
+      "forecast": 3743.92,
+      "lower_95": 3655.13,
+      "upper_95": 3832.72
     },
     {
       "date": "2026-12-21",
-      "forecast": 3755.86,
-      "lower_95": 3633.33,
-      "upper_95": 3878.38
+      "forecast": 3754.57,
+      "lower_95": 3632.05,
+      "upper_95": 3877.08
     },
     {
       "date": "2026-12-22",
-      "forecast": 3747.59,
-      "lower_95": 3599.01,
-      "upper_95": 3896.18
+      "forecast": 3745.99,
+      "lower_95": 3597.46,
+      "upper_95": 3894.52
     },
     {
       "date": "2026-12-23",
-      "forecast": 3739.91,
-      "lower_95": 3567.81,
-      "upper_95": 3912.0
+      "forecast": 3738.56,
+      "lower_95": 3566.59,
+      "upper_95": 3910.54
     },
     {
       "date": "2026-12-24",
-      "forecast": 3727.48,
-      "lower_95": 3532.81,
-      "upper_95": 3922.15
+      "forecast": 3726.91,
+      "lower_95": 3532.43,
+      "upper_95": 3921.39
     },
     {
       "date": "2026-12-28",
-      "forecast": 3732.7,
-      "lower_95": 3517.33,
-      "upper_95": 3948.07
+      "forecast": 3732.6,
+      "lower_95": 3517.47,
+      "upper_95": 3947.73
     },
     {
       "date": "2026-12-29",
-      "forecast": 3738.06,
-      "lower_95": 3504.49,
-      "upper_95": 3971.62
+      "forecast": 3737.91,
+      "lower_95": 3504.61,
+      "upper_95": 3971.21
     },
     {
       "date": "2026-12-30",
-      "forecast": 3750.67,
-      "lower_95": 3501.55,
-      "upper_95": 3999.79
+      "forecast": 3749.85,
+      "lower_95": 3501.0,
+      "upper_95": 3998.69
     },
     {
       "date": "2026-12-31",
-      "forecast": 3747.85,
-      "lower_95": 3484.62,
-      "upper_95": 4011.07
+      "forecast": 3746.47,
+      "lower_95": 3483.52,
+      "upper_95": 4009.41
     },
     {
       "date": "2027-01-04",
-      "forecast": 3744.84,
-      "lower_95": 3467.97,
-      "upper_95": 4021.71
+      "forecast": 3743.31,
+      "lower_95": 3466.73,
+      "upper_95": 4019.89
     },
     {
       "date": "2027-01-05",
-      "forecast": 3732.64,
-      "lower_95": 3441.8,
-      "upper_95": 4023.48
+      "forecast": 3731.65,
+      "lower_95": 3441.13,
+      "upper_95": 4022.18
     },
     {
       "date": "2027-01-06",
-      "forecast": 3733.71,
-      "lower_95": 3428.99,
-      "upper_95": 4038.43
+      "forecast": 3733.31,
+      "lower_95": 3428.93,
+      "upper_95": 4037.69
     },
     {
       "date": "2027-01-07",
-      "forecast": 3734.51,
-      "lower_95": 3416.53,
-      "upper_95": 4052.49
+      "forecast": 3734.42,
+      "lower_95": 3416.81,
+      "upper_95": 4052.03
     },
     {
       "date": "2027-01-08",
-      "forecast": 3745.86,
-      "lower_95": 3415.86,
-      "upper_95": 4075.85
+      "forecast": 3745.38,
+      "lower_95": 3415.77,
+      "upper_95": 4074.98
     },
     {
       "date": "2027-01-11",
-      "forecast": 3745.94,
-      "lower_95": 3404.84,
-      "upper_95": 4087.04
+      "forecast": 3744.91,
+      "lower_95": 3404.22,
+      "upper_95": 4085.6
     },
     {
       "date": "2027-01-12",
-      "forecast": 3747.1,
-      "lower_95": 3395.38,
-      "upper_95": 4098.83
+      "forecast": 3745.64,
+      "lower_95": 3394.33,
+      "upper_95": 4096.95
     },
     {
       "date": "2027-01-13",
-      "forecast": 3736.89,
-      "lower_95": 3374.38,
-      "upper_95": 4099.41
+      "forecast": 3735.65,
+      "lower_95": 3373.55,
+      "upper_95": 4097.75
     },
     {
       "date": "2027-01-14",
-      "forecast": 3736.17,
-      "lower_95": 3362.74,
-      "upper_95": 4109.6
+      "forecast": 3735.41,
+      "lower_95": 3362.41,
+      "upper_95": 4108.42
     },
     {
       "date": "2027-01-15",
-      "forecast": 3733.36,
-      "lower_95": 3349.09,
-      "upper_95": 4117.62
+      "forecast": 3733.11,
+      "lower_95": 3349.3,
+      "upper_95": 4116.93
     },
     {
       "date": "2027-01-19",
-      "forecast": 3742.3,
-      "lower_95": 3347.83,
-      "upper_95": 4136.77
+      "forecast": 3741.98,
+      "lower_95": 3347.98,
+      "upper_95": 4135.98
     },
     {
       "date": "2027-01-20",
-      "forecast": 3743.22,
-      "lower_95": 3339.16,
-      "upper_95": 4147.29
+      "forecast": 3742.51,
+      "lower_95": 3338.95,
+      "upper_95": 4146.08
     },
     {
       "date": "2027-01-21",
-      "forecast": 3747.34,
-      "lower_95": 3334.17,
-      "upper_95": 4160.51
+      "forecast": 3746.09,
+      "lower_95": 3333.42,
+      "upper_95": 4158.76
     },
     {
       "date": "2027-01-22",
-      "forecast": 3739.7,
-      "lower_95": 3317.42,
-      "upper_95": 4161.97
+      "forecast": 3738.38,
+      "lower_95": 3316.61,
+      "upper_95": 4160.16
     },
     {
       "date": "2027-01-25",
-      "forecast": 3738.91,
-      "lower_95": 3307.45,
-      "upper_95": 4170.38
+      "forecast": 3737.88,
+      "lower_95": 3306.92,
+      "upper_95": 4168.84
     },
     {
       "date": "2027-01-26",
-      "forecast": 3733.83,
-      "lower_95": 3293.09,
-      "upper_95": 4174.58
+      "forecast": 3733.34,
+      "lower_95": 3293.11,
+      "upper_95": 4173.56
     },
     {
       "date": "2027-01-27",
-      "forecast": 3740.24,
-      "lower_95": 3290.51,
-      "upper_95": 4189.97
+      "forecast": 3739.91,
+      "lower_95": 3290.72,
+      "upper_95": 4189.1
     },
     {
       "date": "2027-01-28",
-      "forecast": 3740.64,
-      "lower_95": 3282.3,
-      "upper_95": 4198.98
+      "forecast": 3740.15,
+      "lower_95": 3282.37,
+      "upper_95": 4197.92
     },
     {
       "date": "2027-01-29",
-      "forecast": 3746.36,
-      "lower_95": 3279.84,
-      "upper_95": 4212.87
+      "forecast": 3745.36,
+      "lower_95": 3279.42,
+      "upper_95": 4211.31
     },
     {
       "date": "2027-02-01",
-      "forecast": 3741.06,
-      "lower_95": 3266.47,
-      "upper_95": 4215.65
+      "forecast": 3739.83,
+      "lower_95": 3265.82,
+      "upper_95": 4213.84
     },
     {
       "date": "2027-02-02",
-      "forecast": 3741.21,
-      "lower_95": 3258.56,
-      "upper_95": 4223.87
+      "forecast": 3740.03,
+      "lower_95": 3257.95,
+      "upper_95": 4222.1
     }
   ],
   "disclaimer": "Risk monitoring only. Not investment advice. Past patterns do not guarantee future returns.",
-  "summary_text": "GOLD PRICE RISK MONITOR - data through 2026-12-17\nLatest price: $3734.60 per troy ounce\n30-trading-day forecast (ARIMA(3, 1, 3)): $3741.21, 95% range $3258.56 to $4223.87 (range width 25.8% of price)\nForecast change vs today: +0.18%. Distance from today's price to the 95% lower bound: -12.75%\nIndicators: 20-day average $3689.56, 50-day average $3903.09, price vs 50-day average -4.32%, 20-day average is BELOW the 50-day average\nVolatility: 20-day 2.10% per day, 1-year 1.85% per day, ratio 1.14\nTrigger T1 Downside risk (limit 10.4% below today): FIRED\nTrigger T2 Volatility spike (limit ratio 1.43): ok\nTrigger T3 Price stretched from 50-day average (limit +/-7.9%): ok\nTriggers fired: 1 of 3\nModel accuracy from rolling 30-day tests (lower is better):\n  - ARIMA: MAE $235.42, RMSE $279.22, MAPE 5.30%\n  - Holt Damped ETS: MAE $240.58, RMSE $287.69, MAPE 5.43%\n  - Naive: MAE $245.27, RMSE $289.81, MAPE 5.50%\n  - Moving Average (20d): MAE $321.22, RMSE $360.41, MAPE 7.20%\nBest model by MAPE: ARIMA. Forecast model used: ARIMA(3, 1, 3).\nLimits: Risk monitoring only. Not investment advice. Past patterns do not guarantee future returns."
+  "summary_text": "GOLD PRICE RISK MONITOR - data through 2026-12-17\nLatest price: $3734.60 per troy ounce\n30-trading-day forecast (ARIMA(3, 1, 3)): $3740.03, 95% range $3257.95 to $4222.10 (range width 25.8% of price)\nForecast change vs today: +0.15%. Distance from today's price to the 95% lower bound: -12.76%\nIndicators: 20-day average $3689.56, 50-day average $3903.09, price vs 50-day average -4.32%, 20-day average is BELOW the 50-day average\nVolatility: 20-day 2.10% per day, 1-year 1.85% per day, ratio 1.14\nTrigger T1 Downside risk (limit 10.4% below today): FIRED\nTrigger T2 Volatility spike (limit ratio 1.43): ok\nTrigger T3 Price stretched from 50-day average (limit +/-7.9%): ok\nTriggers fired: 1 of 3\nModel accuracy from rolling 30-day tests (lower is better):\n  - ARIMA: MAE $234.49, RMSE $278.21, MAPE 5.28%\n  - Holt Damped ETS: MAE $240.58, RMSE $287.69, MAPE 5.43%\n  - Naive: MAE $245.27, RMSE $289.81, MAPE 5.50%\n  - Moving Average (20d): MAE $321.22, RMSE $360.41, MAPE 7.20%\nBest model by MAPE: ARIMA. Forecast model used: ARIMA(3, 1, 3).\nLimits: Risk monitoring only. Not investment advice. Past patterns do not guarantee future returns."
 }
